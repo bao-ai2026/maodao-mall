@@ -1,0 +1,26 @@
+# 外部配置文件示例
+# 此文件用于在启动时通过 --spring.config.location 参数指定
+
+server:
+  port: 8080
+
+spring:
+  # 数据源配置
+  datasource:
+    url: jdbc:mysql://your-mysql-host:3306/ecommerce?useUnicode=true&characterEncoding=utf8&useSSL=false&serverTimezone=Asia/Shanghai
+    username: your-username
+    password: your-password
+
+  # Redis配置
+  redis:
+    host: your-redis-host
+    port: 6379
+    password: your-redis-password
+
+# RocketMQ配置
+rocketmq:
+  name-server: your-rocketmq-nameserver:9876
+
+# JWT配置
+jwt:
+  secret: your-jwt-secret-key
